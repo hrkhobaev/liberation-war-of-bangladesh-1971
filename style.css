@@ -1,0 +1,21 @@
+.hero {
+    height: 80vh;
+    background:url('images/homebg01.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+.hero div p{
+    font-size: 20px;
+    font-weight: 500;
+}
+/* linear-gradient(rgba(0,50,0,0.7), rgba(0,50,0,0.7)), */
+.gallery-box {
+    height: 200px;
+    background: #6c757d;
+    border-radius: 10px;
+}
+
+
+
+
+
